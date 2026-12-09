@@ -32,6 +32,10 @@ Negative split 2%  4:53 → 4:41 /km · 7:51 → 7:33 /mi
 
 In a terminal, splits faster than target pace show in green, slower ones in yellow, and the halfway row is highlighted. Colour turns off automatically when output is piped or `NO_COLOR` is set.
 
+### In the browser
+
+rabbit also runs as a web app at [code.dnorton.org/rabbit-pace](https://code.dnorton.org/rabbit-pace/), with the same calculations as the CLI: the Go code is compiled to WebAssembly. It adds a few things that suit a phone: pacing and fuel-stop planning, race predictions, training paces, and a printable pace band to tape around your wrist. Add it to your home screen (Safari's Share → **Add to Home Screen**, or **Install app** in Chrome on Android) and it works offline, so it's there at the start line even with no signal.
+
 ### Install
 
 ```bash
