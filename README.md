@@ -1,7 +1,6 @@
 <img src="./assets/profile.jpg" alt="Daniel Norton" width="150" align="right">
 
-Hi, I'm Daniel! I'm a principal software engineer at [The Contract Network](https://www.thecontractnetwork.com/)
-
+Hi, I'm Daniel! I'm a principal software engineer
 Happy to chat about AWS, running, craft beer 🍺, or UGA football. 
 
 ### Where to Find Me
